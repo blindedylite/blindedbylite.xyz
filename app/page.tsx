@@ -1,5 +1,5 @@
+import { HomeContent } from './home-content';
+
 export default function Home() {
-  return (
-    <div className="min-h-screen flex items-center justify-center">Original backup</div>
-  );
+  return <HomeContent />;
 }
